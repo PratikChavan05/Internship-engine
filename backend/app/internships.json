@@ -1,0 +1,902 @@
+[
+  {
+    "id": "INT-001",
+    "title": "Education Support Intern",
+    "company": "NextGen AI Labs",
+    "location": "Pune, Maharashtra",
+    "sector": "Social Sector",
+    "skills": ["Community Outreach", "Communication", "Field Coordination"],
+    "apply_url": "https://pm-internships.example/apply/INT-001"
+  },
+  {
+    "id": "INT-002",
+    "title": "Pharma Research Intern",
+    "company": "SkyNet Solutions",
+    "location": "Chennai, Tamil Nadu",
+    "sector": "Healthcare",
+    "skills": ["Biostatistics", "Lab Work", "Communication"],
+    "apply_url": "https://pm-internships.example/apply/INT-002"
+  },
+  {
+    "id": "INT-003",
+    "title": "Rural Outreach Intern",
+    "company": "GeoIndia",
+    "location": "Bengaluru, Karnataka",
+    "sector": "Agriculture",
+    "skills": ["IoT", "Field Research", "Logistics"],
+    "apply_url": "https://pm-internships.example/apply/INT-003"
+  },
+  {
+    "id": "INT-004",
+    "title": "Legal Research Intern",
+    "company": "FarmTech India",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Legal",
+    "skills": ["Drafting", "Cyber Law", "Legal Research"],
+    "apply_url": "https://pm-internships.example/apply/INT-004"
+  },
+  {
+    "id": "INT-005",
+    "title": "Creative Writing Intern",
+    "company": "LawBridge Associates",
+    "location": "Chennai, Tamil Nadu",
+    "sector": "Media",
+    "skills": ["Storytelling", "Writing", "SEO Basics"],
+    "apply_url": "https://pm-internships.example/apply/INT-005"
+  },
+  {
+    "id": "INT-006",
+    "title": "Paralegal Intern",
+    "company": "FarmTech India",
+    "location": "Lucknow, Uttar Pradesh",
+    "sector": "Legal",
+    "skills": ["Legal Research", "Drafting", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-006"
+  },
+  {
+    "id": "INT-007",
+    "title": "Risk Analysis Intern",
+    "company": "AgriSupply Co.",
+    "location": "Bhopal, Madhya Pradesh",
+    "sector": "Finance",
+    "skills": ["Accounting", "Financial Analysis", "Excel"],
+    "apply_url": "https://pm-internships.example/apply/INT-007"
+  },
+  {
+    "id": "INT-008",
+    "title": "FinTech Intern",
+    "company": "BioHealth Labs",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Finance",
+    "skills": ["Risk Modeling", "Accounting", "Excel"],
+    "apply_url": "https://pm-internships.example/apply/INT-008"
+  },
+  {
+    "id": "INT-009",
+    "title": "Fullstack Intern",
+    "company": "NextGen AI Labs",
+    "location": "Kolkata, West Bengal",
+    "sector": "Information Technology",
+    "skills": ["Kubernetes", "Machine Learning", "Cloud"],
+    "apply_url": "https://pm-internships.example/apply/INT-009"
+  },
+  {
+    "id": "INT-010",
+    "title": "Rural Outreach Intern",
+    "company": "Inkspire Studios",
+    "location": "Nagpur, Maharashtra",
+    "sector": "Agriculture",
+    "skills": ["Logistics", "Field Research", "Crop Analytics"],
+    "apply_url": "https://pm-internships.example/apply/INT-010"
+  },
+  {
+    "id": "INT-011",
+    "title": "Remote Sensing Intern",
+    "company": "Sahitya Media",
+    "location": "Remote",
+    "sector": "Geospatial",
+    "skills": ["GIS", "Remote Sensing", "Satellite Data"],
+    "apply_url": "https://pm-internships.example/apply/INT-011"
+  },
+  {
+    "id": "INT-012",
+    "title": "Cloud Engineering Intern",
+    "company": "Inkspire Studios",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Information Technology",
+    "skills": ["Java", "Kubernetes", "React"],
+    "apply_url": "https://pm-internships.example/apply/INT-012"
+  },
+  {
+    "id": "INT-013",
+    "title": "Data Analysis Intern",
+    "company": "Nayi Disha NGO",
+    "location": "Bengaluru, Karnataka",
+    "sector": "Healthcare",
+    "skills": ["Communication", "Data Analysis", "Lab Work"],
+    "apply_url": "https://pm-internships.example/apply/INT-013"
+  },
+  {
+    "id": "INT-014",
+    "title": "Digital Marketing Intern",
+    "company": "AgriSupply Co.",
+    "location": "Bengaluru, Karnataka",
+    "sector": "Marketing",
+    "skills": ["Social Media", "Google Analytics", "SEO"],
+    "apply_url": "https://pm-internships.example/apply/INT-014"
+  },
+  {
+    "id": "INT-015",
+    "title": "Hospital Administration Intern",
+    "company": "AdSphere Media",
+    "location": "Bengaluru, Karnataka",
+    "sector": "Healthcare",
+    "skills": ["Biostatistics", "Lab Work", "Communication"],
+    "apply_url": "https://pm-internships.example/apply/INT-015"
+  },
+  {
+    "id": "INT-016",
+    "title": "Legal Research Intern",
+    "company": "AdSphere Media",
+    "location": "Bhopal, Madhya Pradesh",
+    "sector": "Legal",
+    "skills": ["Cyber Law", "Drafting", "Legal Research"],
+    "apply_url": "https://pm-internships.example/apply/INT-016"
+  },
+  {
+    "id": "INT-017",
+    "title": "Community Outreach Intern",
+    "company": "AdSphere Media",
+    "location": "Mumbai, Maharashtra",
+    "sector": "Social Sector",
+    "skills": ["Communication", "Field Coordination", "MS Office"],
+    "apply_url": "https://pm-internships.example/apply/INT-017"
+  },
+  {
+    "id": "INT-018",
+    "title": "Content Writing Intern",
+    "company": "EarthVision",
+    "location": "Remote",
+    "sector": "Media",
+    "skills": ["Writing", "SEO Basics", "Storytelling"],
+    "apply_url": "https://pm-internships.example/apply/INT-018"
+  },
+  {
+    "id": "INT-019",
+    "title": "AI Research Intern",
+    "company": "NextGen AI Labs",
+    "location": "Remote",
+    "sector": "Information Technology",
+    "skills": ["SQL", "Kubernetes", "Machine Learning"],
+    "apply_url": "https://pm-internships.example/apply/INT-019"
+  },
+  {
+    "id": "INT-020",
+    "title": "Pharma Research Intern",
+    "company": "LifeCare Hospital",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Healthcare",
+    "skills": ["MS Office", "Biostatistics", "Lab Work"],
+    "apply_url": "https://pm-internships.example/apply/INT-020"
+  },
+  {
+    "id": "INT-021",
+    "title": "Remote Sensing Intern",
+    "company": "NextGen AI Labs",
+    "location": "Delhi, India",
+    "sector": "Geospatial",
+    "skills": ["Remote Sensing", "Satellite Data", "GIS"],
+    "apply_url": "https://pm-internships.example/apply/INT-021"
+  },
+  {
+    "id": "INT-022",
+    "title": "Policy Research Intern",
+    "company": "Inkspire Studios",
+    "location": "Pune, Maharashtra",
+    "sector": "Social Sector",
+    "skills": ["MS Office", "Community Outreach", "Field Coordination"],
+    "apply_url": "https://pm-internships.example/apply/INT-022"
+  },
+  {
+    "id": "INT-023",
+    "title": "Content Writing Intern",
+    "company": "FarmTech India",
+    "location": "Mumbai, Maharashtra",
+    "sector": "Media",
+    "skills": ["SEO Basics", "Writing", "Storytelling"],
+    "apply_url": "https://pm-internships.example/apply/INT-023"
+  },
+  {
+    "id": "INT-024",
+    "title": "Hospital Administration Intern",
+    "company": "NextGen AI Labs",
+    "location": "Chennai, Tamil Nadu",
+    "sector": "Healthcare",
+    "skills": ["Communication", "Biostatistics", "MS Office"],
+    "apply_url": "https://pm-internships.example/apply/INT-024"
+  },
+  {
+    "id": "INT-025",
+    "title": "Pharma Research Intern",
+    "company": "NextGen AI Labs",
+    "location": "Mumbai, Maharashtra",
+    "sector": "Healthcare",
+    "skills": ["Data Analysis", "MS Office", "Biostatistics"],
+    "apply_url": "https://pm-internships.example/apply/INT-025"
+  },
+  {
+    "id": "INT-026",
+    "title": "Geospatial Data Intern",
+    "company": "Swasth Analytics",
+    "location": "Patna, Bihar",
+    "sector": "Geospatial",
+    "skills": ["Satellite Data", "QGIS", "GIS"],
+    "apply_url": "https://pm-internships.example/apply/INT-026"
+  },
+  {
+    "id": "INT-027",
+    "title": "Fullstack Intern",
+    "company": "BioHealth Labs",
+    "location": "Remote",
+    "sector": "Information Technology",
+    "skills": ["Cloud", "Kubernetes", "SQL"],
+    "apply_url": "https://pm-internships.example/apply/INT-027"
+  },
+  {
+    "id": "INT-028",
+    "title": "AgriTech Intern",
+    "company": "Digital Bharat Labs",
+    "location": "Chennai, Tamil Nadu",
+    "sector": "Agriculture",
+    "skills": ["Field Research", "Crop Analytics", "IoT"],
+    "apply_url": "https://pm-internships.example/apply/INT-028"
+  },
+  {
+    "id": "INT-029",
+    "title": "Cyber Law Intern",
+    "company": "AgriSupply Co.",
+    "location": "Remote",
+    "sector": "Legal",
+    "skills": ["Legal Research", "Drafting", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-029"
+  },
+  {
+    "id": "INT-030",
+    "title": "Creative Writing Intern",
+    "company": "NextGen AI Labs",
+    "location": "Delhi, India",
+    "sector": "Media",
+    "skills": ["Research", "Writing", "Storytelling"],
+    "apply_url": "https://pm-internships.example/apply/INT-030"
+  },
+  {
+    "id": "INT-031",
+    "title": "Market Research Intern",
+    "company": "BioHealth Labs",
+    "location": "Hyderabad, Telangana",
+    "sector": "Marketing",
+    "skills": ["Content Creation", "SEO", "Communication"],
+    "apply_url": "https://pm-internships.example/apply/INT-031"
+  },
+  {
+    "id": "INT-032",
+    "title": "Education Support Intern",
+    "company": "LawBridge Associates",
+    "location": "Nagpur, Maharashtra",
+    "sector": "Social Sector",
+    "skills": ["Field Coordination", "MS Office", "Communication"],
+    "apply_url": "https://pm-internships.example/apply/INT-032"
+  },
+  {
+    "id": "INT-033",
+    "title": "Digital Marketing Intern",
+    "company": "AgriSupply Co.",
+    "location": "Patna, Bihar",
+    "sector": "Marketing",
+    "skills": ["Social Media", "Google Analytics", "SEO"],
+    "apply_url": "https://pm-internships.example/apply/INT-033"
+  },
+  {
+    "id": "INT-034",
+    "title": "Market Research Intern",
+    "company": "NextGen AI Labs",
+    "location": "Kolkata, West Bengal",
+    "sector": "Marketing",
+    "skills": ["Google Analytics", "Social Media", "SEO"],
+    "apply_url": "https://pm-internships.example/apply/INT-034"
+  },
+  {
+    "id": "INT-035",
+    "title": "Policy Research Intern",
+    "company": "GeoIndia",
+    "location": "Bengaluru, Karnataka",
+    "sector": "Social Sector",
+    "skills": ["Field Coordination", "Community Outreach", "Communication"],
+    "apply_url": "https://pm-internships.example/apply/INT-035"
+  },
+  {
+    "id": "INT-036",
+    "title": "Pharma Research Intern",
+    "company": "AdSphere Media",
+    "location": "Lucknow, Uttar Pradesh",
+    "sector": "Healthcare",
+    "skills": ["Lab Work", "Biostatistics", "Data Analysis"],
+    "apply_url": "https://pm-internships.example/apply/INT-036"
+  },
+  {
+    "id": "INT-037",
+    "title": "Journalism Intern",
+    "company": "Sahitya Media",
+    "location": "Nagpur, Maharashtra",
+    "sector": "Media",
+    "skills": ["Storytelling", "Writing", "SEO Basics"],
+    "apply_url": "https://pm-internships.example/apply/INT-037"
+  },
+  {
+    "id": "INT-038",
+    "title": "AgriTech Intern",
+    "company": "GeoIndia",
+    "location": "Chennai, Tamil Nadu",
+    "sector": "Agriculture",
+    "skills": ["IoT", "Logistics", "Field Research"],
+    "apply_url": "https://pm-internships.example/apply/INT-038"
+  },
+  {
+    "id": "INT-039",
+    "title": "Risk Analysis Intern",
+    "company": "BioHealth Labs",
+    "location": "Remote",
+    "sector": "Finance",
+    "skills": ["Excel", "Financial Analysis", "Risk Modeling"],
+    "apply_url": "https://pm-internships.example/apply/INT-039"
+  },
+  {
+    "id": "INT-040",
+    "title": "Policy Research Intern",
+    "company": "LawBridge Associates",
+    "location": "Chennai, Tamil Nadu",
+    "sector": "Social Sector",
+    "skills": ["Community Outreach", "Field Coordination", "MS Office"],
+    "apply_url": "https://pm-internships.example/apply/INT-040"
+  },
+  {
+    "id": "INT-041",
+    "title": "GIS Mapping Intern",
+    "company": "NextGen AI Labs",
+    "location": "Lucknow, Uttar Pradesh",
+    "sector": "Geospatial",
+    "skills": ["Satellite Data", "Remote Sensing", "GIS"],
+    "apply_url": "https://pm-internships.example/apply/INT-041"
+  },
+  {
+    "id": "INT-042",
+    "title": "AI Research Intern",
+    "company": "SkyNet Solutions",
+    "location": "Delhi, India",
+    "sector": "Information Technology",
+    "skills": ["React", "Python", "Cloud"],
+    "apply_url": "https://pm-internships.example/apply/INT-042"
+  },
+  {
+    "id": "INT-043",
+    "title": "Accounting Intern",
+    "company": "MobileFirst India",
+    "location": "Bengaluru, Karnataka",
+    "sector": "Finance",
+    "skills": ["Financial Analysis", "Risk Modeling", "Accounting"],
+    "apply_url": "https://pm-internships.example/apply/INT-043"
+  },
+  {
+    "id": "INT-044",
+    "title": "Cyber Law Intern",
+    "company": "AdSphere Media",
+    "location": "Hyderabad, Telangana",
+    "sector": "Legal",
+    "skills": ["Cyber Law", "Legal Research", "Drafting"],
+    "apply_url": "https://pm-internships.example/apply/INT-044"
+  },
+  {
+    "id": "INT-045",
+    "title": "Remote Sensing Intern",
+    "company": "Inkspire Studios",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Geospatial",
+    "skills": ["QGIS", "GIS", "Satellite Data"],
+    "apply_url": "https://pm-internships.example/apply/INT-045"
+  },
+  {
+    "id": "INT-046",
+    "title": "Remote Sensing Intern",
+    "company": "Sahitya Media",
+    "location": "Hyderabad, Telangana",
+    "sector": "Geospatial",
+    "skills": ["Remote Sensing", "Satellite Data", "GIS"],
+    "apply_url": "https://pm-internships.example/apply/INT-046"
+  },
+  {
+    "id": "INT-047",
+    "title": "Geospatial Data Intern",
+    "company": "LawBridge Associates",
+    "location": "Remote",
+    "sector": "Geospatial",
+    "skills": ["QGIS", "GIS", "Satellite Data"],
+    "apply_url": "https://pm-internships.example/apply/INT-047"
+  },
+  {
+    "id": "INT-048",
+    "title": "Rural Marketing Intern",
+    "company": "EarthVision",
+    "location": "Kolkata, West Bengal",
+    "sector": "Marketing",
+    "skills": ["Content Creation", "Communication", "Social Media"],
+    "apply_url": "https://pm-internships.example/apply/INT-048"
+  },
+  {
+    "id": "INT-049",
+    "title": "Community Outreach Intern",
+    "company": "SkyNet Solutions",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Social Sector",
+    "skills": ["MS Office", "Communication", "Community Outreach"],
+    "apply_url": "https://pm-internships.example/apply/INT-049"
+  },
+  {
+    "id": "INT-050",
+    "title": "Content Writing Intern",
+    "company": "EarthVision",
+    "location": "Pune, Maharashtra",
+    "sector": "Media",
+    "skills": ["Research", "Storytelling", "SEO Basics"],
+    "apply_url": "https://pm-internships.example/apply/INT-050"
+  },
+  {
+    "id": "INT-051",
+    "title": "Community Outreach Intern",
+    "company": "BioHealth Labs",
+    "location": "Delhi, India",
+    "sector": "Social Sector",
+    "skills": ["MS Office", "Field Coordination", "Community Outreach"],
+    "apply_url": "https://pm-internships.example/apply/INT-051"
+  },
+  {
+    "id": "INT-052",
+    "title": "Content Writing Intern",
+    "company": "Inkspire Studios",
+    "location": "Delhi, India",
+    "sector": "Media",
+    "skills": ["SEO Basics", "Storytelling", "Research"],
+    "apply_url": "https://pm-internships.example/apply/INT-052"
+  },
+  {
+    "id": "INT-053",
+    "title": "Cyber Law Intern",
+    "company": "AgriSupply Co.",
+    "location": "Patna, Bihar",
+    "sector": "Legal",
+    "skills": ["Drafting", "Legal Research", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-053"
+  },
+  {
+    "id": "INT-054",
+    "title": "Rural Marketing Intern",
+    "company": "EarthVision",
+    "location": "Bengaluru, Karnataka",
+    "sector": "Marketing",
+    "skills": ["SEO", "Content Creation", "Google Analytics"],
+    "apply_url": "https://pm-internships.example/apply/INT-054"
+  },
+  {
+    "id": "INT-055",
+    "title": "Journalism Intern",
+    "company": "LifeCare Hospital",
+    "location": "Nagpur, Maharashtra",
+    "sector": "Media",
+    "skills": ["Storytelling", "SEO Basics", "Research"],
+    "apply_url": "https://pm-internships.example/apply/INT-055"
+  },
+  {
+    "id": "INT-056",
+    "title": "Geospatial Data Intern",
+    "company": "Inkspire Studios",
+    "location": "Kolkata, West Bengal",
+    "sector": "Geospatial",
+    "skills": ["QGIS", "GIS", "Remote Sensing"],
+    "apply_url": "https://pm-internships.example/apply/INT-056"
+  },
+  {
+    "id": "INT-057",
+    "title": "GIS Mapping Intern",
+    "company": "Sahitya Media",
+    "location": "Remote",
+    "sector": "Geospatial",
+    "skills": ["Satellite Data", "GIS", "Remote Sensing"],
+    "apply_url": "https://pm-internships.example/apply/INT-057"
+  },
+  {
+    "id": "INT-058",
+    "title": "Market Research Intern",
+    "company": "FinSecure Pvt Ltd",
+    "location": "Delhi, India",
+    "sector": "Marketing",
+    "skills": ["Content Creation", "Social Media", "Google Analytics"],
+    "apply_url": "https://pm-internships.example/apply/INT-058"
+  },
+  {
+    "id": "INT-059",
+    "title": "Digital Marketing Intern",
+    "company": "Nayi Disha NGO",
+    "location": "Delhi, India",
+    "sector": "Marketing",
+    "skills": ["Social Media", "Communication", "Content Creation"],
+    "apply_url": "https://pm-internships.example/apply/INT-059"
+  },
+  {
+    "id": "INT-060",
+    "title": "Data Analysis Intern",
+    "company": "MobileFirst India",
+    "location": "Chennai, Tamil Nadu",
+    "sector": "Healthcare",
+    "skills": ["Lab Work", "Biostatistics", "Data Analysis"],
+    "apply_url": "https://pm-internships.example/apply/INT-060"
+  },
+  {
+    "id": "INT-061",
+    "title": "Cyber Law Intern",
+    "company": "CityCare Hospital",
+    "location": "Kolkata, West Bengal",
+    "sector": "Legal",
+    "skills": ["Legal Research", "Drafting", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-061"
+  },
+  {
+    "id": "INT-062",
+    "title": "Web Development Intern",
+    "company": "AgriSupply Co.",
+    "location": "Bhopal, Madhya Pradesh",
+    "sector": "Information Technology",
+    "skills": ["Docker", "SQL", "Python"],
+    "apply_url": "https://pm-internships.example/apply/INT-062"
+  },
+  {
+    "id": "INT-063",
+    "title": "Community Outreach Intern",
+    "company": "SkyNet Solutions",
+    "location": "Remote",
+    "sector": "Social Sector",
+    "skills": ["Communication", "MS Office", "Community Outreach"],
+    "apply_url": "https://pm-internships.example/apply/INT-063"
+  },
+  {
+    "id": "INT-064",
+    "title": "Cybersecurity Intern",
+    "company": "Inkspire Studios",
+    "location": "Patna, Bihar",
+    "sector": "Information Technology",
+    "skills": ["Docker", "Machine Learning", "Python"],
+    "apply_url": "https://pm-internships.example/apply/INT-064"
+  },
+  {
+    "id": "INT-065",
+    "title": "Supply Chain Intern",
+    "company": "Sahitya Media",
+    "location": "Lucknow, Uttar Pradesh",
+    "sector": "Agriculture",
+    "skills": ["Field Research", "IoT", "Logistics"],
+    "apply_url": "https://pm-internships.example/apply/INT-065"
+  },
+  {
+    "id": "INT-066",
+    "title": "Legal Research Intern",
+    "company": "SecuGuard",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Legal",
+    "skills": ["Legal Research", "Drafting", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-066"
+  },
+  {
+    "id": "INT-067",
+    "title": "Risk Analysis Intern",
+    "company": "Inkspire Studios",
+    "location": "Kolkata, West Bengal",
+    "sector": "Finance",
+    "skills": ["Risk Modeling", "Excel", "Financial Analysis"],
+    "apply_url": "https://pm-internships.example/apply/INT-067"
+  },
+  {
+    "id": "INT-068",
+    "title": "Journalism Intern",
+    "company": "Swasth Analytics",
+    "location": "Mumbai, Maharashtra",
+    "sector": "Media",
+    "skills": ["Writing", "SEO Basics", "Storytelling"],
+    "apply_url": "https://pm-internships.example/apply/INT-068"
+  },
+  {
+    "id": "INT-069",
+    "title": "Geospatial Data Intern",
+    "company": "SecuGuard",
+    "location": "Hyderabad, Telangana",
+    "sector": "Geospatial",
+    "skills": ["Satellite Data", "GIS", "Remote Sensing"],
+    "apply_url": "https://pm-internships.example/apply/INT-069"
+  },
+  {
+    "id": "INT-070",
+    "title": "Creative Writing Intern",
+    "company": "EarthVision",
+    "location": "Mumbai, Maharashtra",
+    "sector": "Media",
+    "skills": ["Research", "Storytelling", "Writing"],
+    "apply_url": "https://pm-internships.example/apply/INT-070"
+  },
+  {
+    "id": "INT-071",
+    "title": "Remote Sensing Intern",
+    "company": "BioHealth Labs",
+    "location": "Pune, Maharashtra",
+    "sector": "Geospatial",
+    "skills": ["GIS", "Remote Sensing", "Satellite Data"],
+    "apply_url": "https://pm-internships.example/apply/INT-071"
+  },
+  {
+    "id": "INT-072",
+    "title": "Pharma Research Intern",
+    "company": "LifeCare Hospital",
+    "location": "Delhi, India",
+    "sector": "Healthcare",
+    "skills": ["Communication", "Data Analysis", "Lab Work"],
+    "apply_url": "https://pm-internships.example/apply/INT-072"
+  },
+  {
+    "id": "INT-073",
+    "title": "Cyber Law Intern",
+    "company": "NextGen AI Labs",
+    "location": "Nagpur, Maharashtra",
+    "sector": "Legal",
+    "skills": ["Legal Research", "Drafting", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-073"
+  },
+  {
+    "id": "INT-074",
+    "title": "Rural Marketing Intern",
+    "company": "Swasth Analytics",
+    "location": "Nagpur, Maharashtra",
+    "sector": "Marketing",
+    "skills": ["Social Media", "Content Creation", "Communication"],
+    "apply_url": "https://pm-internships.example/apply/INT-074"
+  },
+  {
+    "id": "INT-075",
+    "title": "Legal Research Intern",
+    "company": "GeoIndia",
+    "location": "Patna, Bihar",
+    "sector": "Legal",
+    "skills": ["Drafting", "Cyber Law", "Legal Research"],
+    "apply_url": "https://pm-internships.example/apply/INT-075"
+  },
+  {
+    "id": "INT-076",
+    "title": "Content Writing Intern",
+    "company": "SecuGuard",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Media",
+    "skills": ["Research", "Writing", "Storytelling"],
+    "apply_url": "https://pm-internships.example/apply/INT-076"
+  },
+  {
+    "id": "INT-077",
+    "title": "Fullstack Intern",
+    "company": "LawBridge Associates",
+    "location": "Jaipur, Rajasthan",
+    "sector": "Information Technology",
+    "skills": ["Cloud", "Java", "Kubernetes"],
+    "apply_url": "https://pm-internships.example/apply/INT-077"
+  },
+  {
+    "id": "INT-078",
+    "title": "Rural Outreach Intern",
+    "company": "Swasth Analytics",
+    "location": "Delhi, India",
+    "sector": "Agriculture",
+    "skills": ["IoT", "Field Research", "Crop Analytics"],
+    "apply_url": "https://pm-internships.example/apply/INT-078"
+  },
+  {
+    "id": "INT-079",
+    "title": "Pharma Research Intern",
+    "company": "GeoIndia",
+    "location": "Delhi, India",
+    "sector": "Healthcare",
+    "skills": ["Data Analysis", "Communication", "Lab Work"],
+    "apply_url": "https://pm-internships.example/apply/INT-079"
+  },
+  {
+    "id": "INT-080",
+    "title": "Geospatial Data Intern",
+    "company": "NextGen AI Labs",
+    "location": "Bhopal, Madhya Pradesh",
+    "sector": "Geospatial",
+    "skills": ["GIS", "Satellite Data", "Remote Sensing"],
+    "apply_url": "https://pm-internships.example/apply/INT-080"
+  },
+  {
+    "id": "INT-081",
+    "title": "Education Support Intern",
+    "company": "FinSecure Pvt Ltd",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Social Sector",
+    "skills": ["MS Office", "Communication", "Field Coordination"],
+    "apply_url": "https://pm-internships.example/apply/INT-081"
+  },
+  {
+    "id": "INT-082",
+    "title": "Content Writing Intern",
+    "company": "GeoIndia",
+    "location": "Mumbai, Maharashtra",
+    "sector": "Media",
+    "skills": ["Storytelling", "SEO Basics", "Writing"],
+    "apply_url": "https://pm-internships.example/apply/INT-082"
+  },
+  {
+    "id": "INT-083",
+    "title": "AgriTech Intern",
+    "company": "NextGen AI Labs",
+    "location": "Bhopal, Madhya Pradesh",
+    "sector": "Agriculture",
+    "skills": ["Logistics", "Field Research", "Crop Analytics"],
+    "apply_url": "https://pm-internships.example/apply/INT-083"
+  },
+  {
+    "id": "INT-084",
+    "title": "Cyber Law Intern",
+    "company": "AdSphere Media",
+    "location": "Bhopal, Madhya Pradesh",
+    "sector": "Legal",
+    "skills": ["Legal Research", "Drafting", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-084"
+  },
+  {
+    "id": "INT-085",
+    "title": "Risk Analysis Intern",
+    "company": "LifeCare Hospital",
+    "location": "Pune, Maharashtra",
+    "sector": "Finance",
+    "skills": ["Risk Modeling", "Financial Analysis", "Excel"],
+    "apply_url": "https://pm-internships.example/apply/INT-085"
+  },
+  {
+    "id": "INT-086",
+    "title": "Community Outreach Intern",
+    "company": "Nayi Disha NGO",
+    "location": "Remote",
+    "sector": "Social Sector",
+    "skills": ["Field Coordination", "Communication", "MS Office"],
+    "apply_url": "https://pm-internships.example/apply/INT-086"
+  },
+  {
+    "id": "INT-087",
+    "title": "Cloud Engineering Intern",
+    "company": "CityCare Hospital",
+    "location": "Mumbai, Maharashtra",
+    "sector": "Information Technology",
+    "skills": ["Cloud", "Kubernetes", "Docker"],
+    "apply_url": "https://pm-internships.example/apply/INT-087"
+  },
+  {
+    "id": "INT-088",
+    "title": "Hospital Administration Intern",
+    "company": "Nayi Disha NGO",
+    "location": "Bhopal, Madhya Pradesh",
+    "sector": "Healthcare",
+    "skills": ["Communication", "Biostatistics", "Lab Work"],
+    "apply_url": "https://pm-internships.example/apply/INT-088"
+  },
+  {
+    "id": "INT-089",
+    "title": "Pharma Research Intern",
+    "company": "FarmTech India",
+    "location": "Kolkata, West Bengal",
+    "sector": "Healthcare",
+    "skills": ["MS Office", "Lab Work", "Data Analysis"],
+    "apply_url": "https://pm-internships.example/apply/INT-089"
+  },
+  {
+    "id": "INT-090",
+    "title": "Rural Marketing Intern",
+    "company": "AgriSupply Co.",
+    "location": "Pune, Maharashtra",
+    "sector": "Marketing",
+    "skills": ["Google Analytics", "Content Creation", "Social Media"],
+    "apply_url": "https://pm-internships.example/apply/INT-090"
+  },
+  {
+    "id": "INT-091",
+    "title": "Accounting Intern",
+    "company": "GeoIndia",
+    "location": "Patna, Bihar",
+    "sector": "Finance",
+    "skills": ["Excel", "Risk Modeling", "Financial Analysis"],
+    "apply_url": "https://pm-internships.example/apply/INT-091"
+  },
+  {
+    "id": "INT-092",
+    "title": "Community Outreach Intern",
+    "company": "Inkspire Studios",
+    "location": "Patna, Bihar",
+    "sector": "Social Sector",
+    "skills": ["Communication", "Field Coordination", "MS Office"],
+    "apply_url": "https://pm-internships.example/apply/INT-092"
+  },
+  {
+    "id": "INT-093",
+    "title": "Legal Research Intern",
+    "company": "Inkspire Studios",
+    "location": "Patna, Bihar",
+    "sector": "Legal",
+    "skills": ["Drafting", "Legal Research", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-093"
+  },
+  {
+    "id": "INT-094",
+    "title": "Remote Sensing Intern",
+    "company": "AdSphere Media",
+    "location": "Nagpur, Maharashtra",
+    "sector": "Geospatial",
+    "skills": ["Remote Sensing", "GIS", "Satellite Data"],
+    "apply_url": "https://pm-internships.example/apply/INT-094"
+  },
+  {
+    "id": "INT-095",
+    "title": "Cyber Law Intern",
+    "company": "AdSphere Media",
+    "location": "Bhopal, Madhya Pradesh",
+    "sector": "Legal",
+    "skills": ["Legal Research", "Drafting", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-095"
+  },
+  {
+    "id": "INT-096",
+    "title": "Digital Marketing Intern",
+    "company": "Swasth Analytics",
+    "location": "Jaipur, Rajasthan",
+    "sector": "Marketing",
+    "skills": ["Content Creation", "Google Analytics", "Social Media"],
+    "apply_url": "https://pm-internships.example/apply/INT-096"
+  },
+  {
+    "id": "INT-097",
+    "title": "Legal Research Intern",
+    "company": "AgriSupply Co.",
+    "location": "Ahmedabad, Gujarat",
+    "sector": "Legal",
+    "skills": ["Drafting", "Legal Research", "Cyber Law"],
+    "apply_url": "https://pm-internships.example/apply/INT-097"
+  },
+  {
+    "id": "INT-098",
+    "title": "Policy Research Intern",
+    "company": "Nayi Disha NGO",
+    "location": "Mumbai, Maharashtra",
+    "sector": "Social Sector",
+    "skills": ["Field Coordination", "MS Office", "Community Outreach"],
+    "apply_url": "https://pm-internships.example/apply/INT-098"
+  },
+  {
+    "id": "INT-099",
+    "title": "Rural Marketing Intern",
+    "company": "FinSecure Pvt Ltd",
+    "location": "Nagpur, Maharashtra",
+    "sector": "Marketing",
+    "skills": ["Social Media", "Content Creation", "Communication"],
+    "apply_url": "https://pm-internships.example/apply/INT-099"
+  },
+  {
+    "id": "INT-100",
+    "title": "Cyber Law Intern",
+    "company": "GeoIndia",
+    "location": "Hyderabad, Telangana",
+    "sector": "Legal",
+    "skills": ["Cyber Law", "Drafting", "Legal Research"],
+    "apply_url": "https://pm-internships.example/apply/INT-100"
+  }
+]
